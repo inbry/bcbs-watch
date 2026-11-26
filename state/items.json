@@ -133,6 +133,25 @@
       "title": "Basel Committee meets to advance supervisory and regulatory initiatives and discuss risks and vulnerabilities to the global banking system",
       "title_ja": ""
     },
+    "d0dbf6e0d97e1bdf": {
+      "channel": "regulatory",
+      "deadline": "",
+      "doc_type": "",
+      "enriched": false,
+      "first_seen": "2026-11-26T03:23:49.145052+00:00",
+      "key": "d0dbf6e0d97e1bdf",
+      "language": "en",
+      "link": "https://www.bis.org/media-releases/20261125-basel-committee-publishes-more-details-2026-assessment-global-systemically-important-banks",
+      "published": "2026-11-25T00:00:00+00:00",
+      "score": null,
+      "source_id": "bcbs-press",
+      "source_label": "BCBS",
+      "summary": "Basel Committee provides additional information regarding the 2026 G-SIB assessment. Further details include global denominators and individual bank indicators. The release accompanies the Financial Stability Board's updated G-SIB list.",
+      "summary_ja": "",
+      "tags": [],
+      "title": "Basel Committee publishes more details on the 2026 assessment of global systemically important banks",
+      "title_ja": ""
+    },
     "e9e729b4534eb63a": {
       "channel": "regulatory",
       "deadline": "",
