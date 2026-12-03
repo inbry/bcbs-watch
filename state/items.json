@@ -57,6 +57,25 @@
       "title": "Basel Committee finalises measures to address window-dressing in the G-SIB framework and consults on G-SIB methodology review",
       "title_ja": ""
     },
+    "8b67ccf2e2858949": {
+      "channel": "regulatory",
+      "deadline": "",
+      "doc_type": "",
+      "enriched": false,
+      "first_seen": "2026-12-03T20:54:26.102435+00:00",
+      "key": "8b67ccf2e2858949",
+      "language": "en",
+      "link": "https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures",
+      "published": "2026-12-03T00:00:00+00:00",
+      "score": null,
+      "source_id": "bcbs-press",
+      "source_label": "BCBS",
+      "summary": "The Basel Committee is continuing its review of targeted elements of its prudential standard for banks’ exposures to cryptoassets. An update on this work will be provided in the first quarter of 2027.",
+      "summary_ja": "",
+      "tags": [],
+      "title": "Basel Committee review of prudential standard for banks’ cryptoasset exposures",
+      "title_ja": ""
+    },
     "a7ab1cfa84fd41a8": {
       "channel": "regulatory",
       "deadline": "",
