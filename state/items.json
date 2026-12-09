@@ -133,6 +133,25 @@
       "title": "Basel III applicable in almost all member jurisdictions by 2027",
       "title_ja": ""
     },
+    "acc68b34bc573ec8": {
+      "channel": "regulatory",
+      "deadline": "",
+      "doc_type": "",
+      "enriched": false,
+      "first_seen": "2026-12-09T05:21:41.542305+00:00",
+      "key": "acc68b34bc573ec8",
+      "language": "en",
+      "link": "https://www.bis.org/media-releases/20261208-basel-committee-publishes-targeted-review-principles-sound-liquidity-risk-management-and",
+      "published": "2026-12-08T00:00:00+00:00",
+      "score": null,
+      "source_id": "bcbs-press",
+      "source_label": "BCBS",
+      "summary": "Basel Committee publishes a targeted review of the Principles for Sound Liquidity Risk Management and Supervision The Basel Committee has published a targeted review of the Principles for Sound Liquidity Risk Management and Supervision. The proposal draws on the relevant inputs and insights the Committee has identified since 2008. The Principles remain relevant and do not require a major overhaul, while some key gaps warrant a targeted review.",
+      "summary_ja": "",
+      "tags": [],
+      "title": "Basel Committee publishes a targeted review of the Principles for Sound Liquidity Risk Management and Supervision",
+      "title_ja": ""
+    },
     "b4323ecb88e561dd": {
       "channel": "regulatory",
       "deadline": "",
