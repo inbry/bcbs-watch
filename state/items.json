@@ -152,6 +152,25 @@
       "title": "Basel Committee publishes a targeted review of the Principles for Sound Liquidity Risk Management and Supervision",
       "title_ja": ""
     },
+    "b28f9505700d9242": {
+      "channel": "regulatory",
+      "deadline": "",
+      "doc_type": "",
+      "enriched": false,
+      "first_seen": "2026-12-15T15:18:09.056814+00:00",
+      "key": "b28f9505700d9242",
+      "language": "en",
+      "link": "https://www.bis.org/media-releases/20261215-basel-committee-finds-hong-kong-sar-compliant-basel-iii-credit-and-operational-risk-weighted",
+      "published": "2026-12-15T00:00:00+00:00",
+      "score": null,
+      "source_id": "bcbs-press",
+      "source_label": "BCBS",
+      "summary": "The Basel Committee on Banking Supervision today published assessment report on Hong Kong SAR’s implementation of the Basel III credit and operational risk weighted assets standards. Hong Kong SAR was assessed as compliant, which is the highest overall grade.",
+      "summary_ja": "",
+      "tags": [],
+      "title": "Basel Committee finds Hong Kong SAR compliant with the Basel III credit and operational risk weighted asset standards",
+      "title_ja": ""
+    },
     "b4323ecb88e561dd": {
       "channel": "regulatory",
       "deadline": "",
